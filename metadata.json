@@ -1,0 +1,6 @@
+{
+  "name": "LT Soluções Climatização",
+  "description": "Desenvolvimento do site moderno e profissional da LT Soluções Climatização, apresentando serviços especializados em climatização residencial, comercial e industrial, instalação, manutenção preventiva (PMOC), limpeza e higienização.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
