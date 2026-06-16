@@ -93,14 +93,6 @@ export default function Footer() {
                   <p className="text-xs text-slate-400 mt-0.5">Visitas e chamados: 08:00h às 18:00h</p>
                 </div>
               </div>
-
-              <div className="flex gap-3 bg-slate-900/60 p-3 rounded-xl border border-slate-850">
-                <Calendar className="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" />
-                <div>
-                  <p className="font-semibold text-slate-200">Sábado</p>
-                  <p className="text-xs text-slate-400 mt-0.5">Plantão técnico: 08:00h às 13:00h</p>
-                </div>
-              </div>
             </div>
 
             <p className="text-[11px] text-slate-500 mt-4 leading-relaxed font-sans">

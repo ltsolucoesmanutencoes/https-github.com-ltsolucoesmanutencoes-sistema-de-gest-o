@@ -92,7 +92,8 @@ export default function ContactForm({ initialServiceId, prefilledBtuInfo, onClea
     };
 
     try {
-      const response = await fetch('https://ais-pre-y6npf3jsj2qtqhe6x3fh6f-783339682859.us-east1.run.app/api/public/solicitar-servico', {
+      const crmApiUrl = (import.meta as any).env.VITE_CRM_API_URL || 'https://ais-pre-y6npf3jsj2qtqhe6x3fh6f-783339682859.us-east1.run.app/api/public/solicitar-servico';
+      const response = await fetch(crmApiUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

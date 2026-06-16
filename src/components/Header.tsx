@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Phone, ShieldCheck } from 'lucide-react';
+import { Phone, ShieldCheck, ExternalLink } from 'lucide-react';
 import LTLogo from './LTLogo';
 
 interface HeaderProps {
@@ -116,17 +116,26 @@ export default function Header({ onContactScroll }: HeaderProps) {
           </nav>
 
           {/* Call-to-actions */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-3">
             <a
               href="tel:+5518997551034"
-              className="hidden sm:flex items-center gap-1 text-slate-700 hover:text-cyan-600 transition-colors text-xs font-semibold font-mono"
+              className="hidden lg:flex items-center gap-1 text-slate-700 hover:text-cyan-600 transition-colors text-xs font-semibold font-mono mr-1"
             >
               <Phone className="w-3.5 h-3.5 text-[#0284c7]" />
               (18) 99755-1034
             </a>
+            <a
+              href="https://sistema.ltsolucoesclimatizacao.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#0284c7] hover:bg-[#0369a1] text-white font-sans font-bold text-xs px-2.5 py-2 md:px-4 md:py-2.5 rounded-lg shadow-sm transition-all active:scale-95 flex items-center gap-1 cursor-pointer"
+            >
+              <ExternalLink className="w-3.5 h-3.5" />
+              Sistema
+            </a>
             <button
               onClick={onContactScroll}
-              className="bg-[#0284c7] hover:bg-[#0369a1] text-white font-sans font-bold text-xs px-3 py-2 md:px-4 md:py-2.5 rounded-lg shadow-sm transition-all active:scale-95 flex items-center gap-1.5 cursor-pointer"
+              className="bg-[#0284c7] hover:bg-[#0369a1] text-white font-sans font-bold text-xs px-2.5 py-2 md:px-4 md:py-2.5 rounded-lg shadow-sm transition-all active:scale-95 flex items-center gap-1 cursor-pointer"
             >
               <ShieldCheck className="w-3.5 h-3.5" />
               Falar com Técnico
